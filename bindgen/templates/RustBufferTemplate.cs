@@ -73,7 +73,8 @@ internal struct ForeignBytes {
 }
 
 // Pins a `byte[]` so Rust can borrow it as `ForeignBytes` without copying. `[ByRef] bytes`
-// (`&[u8]`) arguments take this zero-copy path instead of being copied into a `RustBuffer`.
+// (`&[u8]`) and `[ByMutRef] bytes` (`&mut [u8]`) arguments take this zero-copy path instead of
+// being copied into a `RustBuffer`; for `&mut [u8]`, Rust's writes land in the array itself.
 // The array must stay pinned until the FFI call returns, so this is always used as a
 // `using` declaration wrapping the call.
 internal struct ForeignBytesPin : IDisposable {
@@ -90,6 +91,16 @@ internal struct ForeignBytesPin : IDisposable {
 
     public ForeignBytes Bytes {
         get { return new ForeignBytes { length = _length, data = _handle.AddrOfPinnedObject() }; }
+    }
+
+    // Rust may not see a `&mut [u8]` overlap any other borrow of the same bytes.
+    public static void ThrowIfAliased(byte[] mutable, byte[] other, string mutableName, string otherName) {
+        if (mutable.Length > 0 && object.ReferenceEquals(mutable, other)) {
+            throw new ArgumentException(
+                $"{mutableName} is lent to Rust as writable bytes, so it cannot also be passed as {otherName}",
+                mutableName
+            );
+        }
     }
 
     public void Dispose() {

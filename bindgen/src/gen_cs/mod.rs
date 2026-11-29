@@ -140,8 +140,10 @@ impl Config {
     }
 
     pub fn external_package_name(&self, module_path: &str, namespace: Option<&str>) -> String {
-        let crate_name = module_path.split("::").next().unwrap();
-        match self.external_packages.get(crate_name) {
+        match self
+            .external_packages
+            .get(uniffi_meta::crate_name(module_path))
+        {
             Some(name) => name.clone(),
             None => format!("uniffi.{}", namespace.unwrap_or(module_path)),
         }

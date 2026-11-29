@@ -30,7 +30,7 @@ static class _UniFFILib {
 
     static _UniFFILib() {
         _UniFFILib.uniffiCheckContractApiVersion();
-        {%- if !config.omit_checksums %}
+        {%- if !(config.omit_checksums || ci.skip_checksum_checks) %}
         _UniFFILib.uniffiCheckApiChecksums();
         {%- endif %}
         {% let initialization_fns = self.initialization_fns() %}
@@ -61,7 +61,7 @@ static class _UniFFILib {
         }
     }
 
-    {%- if !config.omit_checksums %}
+    {%- if !(config.omit_checksums || ci.skip_checksum_checks) %}
     static void uniffiCheckApiChecksums() {
         {%- for (name, expected_checksum) in ci.iter_checksums() %}
         {

@@ -334,12 +334,23 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b94f61472cee1439c0b966b47e3aca9ae07e45d070759512cd390ea2bebc6675"
 
 [[package]]
+name = "codespan-reporting"
+version = "0.13.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "af491d569909a7e4dee0ad7db7f5341fef5c614d5b8ec8cf765732aba3cff681"
+dependencies = [
+ "serde",
+ "termcolor",
+ "unicode-width",
+]
+
+[[package]]
 name = "csharp-gap-fixes"
 version = "0.1.0"
 dependencies = [
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -357,8 +368,8 @@ dependencies = [
 name = "enum-variant-field-name-conflict"
 version = "0.1.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -540,8 +551,8 @@ version = "1.0.0"
 dependencies = [
  "once_cell",
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -731,16 +742,16 @@ dependencies = [
 name = "issue-110"
 version = "1.0.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "issue-152"
 version = "1.0.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -749,16 +760,16 @@ version = "1.0.0"
 dependencies = [
  "async-trait",
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "issue-28"
 version = "0.1.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -766,8 +777,8 @@ name = "issue-60"
 version = "1.0.0"
 dependencies = [
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -776,8 +787,8 @@ version = "1.0.0"
 dependencies = [
  "once_cell",
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -785,8 +796,8 @@ name = "issue-76"
 version = "1.0.0"
 dependencies = [
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -855,8 +866,8 @@ dependencies = [
 name = "nested-sequences"
 version = "0.1.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -875,8 +886,8 @@ version = "1.0.0"
 dependencies = [
  "once_cell",
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -995,6 +1006,10 @@ name = "r-efi"
 version = "5.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f"
+
+[[package]]
+name = "remote-trait"
+version = "1.0.0"
 
 [[package]]
 name = "rustc-demangle"
@@ -1184,6 +1199,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "target-lexicon"
+version = "0.13.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8c447be3a2abfa84b2d91680c56600bd6b2873866de27b36ec911be705e291da"
+
+[[package]]
 name = "tempfile"
 version = "3.20.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1339,33 +1360,33 @@ checksum = "4a1a07cc7db3810833284e8d372ccdc6da29741639ecc70c9ec107df0fa6154c"
 
 [[package]]
 name = "uniffi"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a782a48d72cfd7a2d65cfc7c691dbf5375c43104b3c195f7eccc716dcc3540c8"
+checksum = "555ca4a960ec148b0448352af0e06b41c11c553c544cf729d6309ce5fc31841b"
 dependencies = [
  "anyhow",
  "cargo_metadata",
- "uniffi_bindgen 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_build 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_core 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_pipeline 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_bindgen 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_build 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_core 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_pipeline 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "camino",
  "cargo_metadata",
  "clap 4.5.42",
- "uniffi_bindgen 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_build 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_core 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_macros 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_pipeline 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi_bindgen 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_build 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_core 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_macros 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_pipeline 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
@@ -1373,13 +1394,23 @@ name = "uniffi-032-types"
 version = "1.0.0"
 dependencies = [
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+]
+
+[[package]]
+name = "uniffi-033-types"
+version = "1.0.0"
+dependencies = [
+ "remote-trait",
+ "thiserror 1.0.69",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi-bindgen-cs"
-version = "0.12.0+v0.32.0"
+version = "0.13.0+v0.33.0"
 dependencies = [
  "anyhow",
  "askama 0.13.1",
@@ -1393,9 +1424,9 @@ dependencies = [
  "serde_json",
  "textwrap",
  "toml",
- "uniffi_bindgen 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_meta 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_udl 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_bindgen 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_meta 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_udl 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1415,6 +1446,7 @@ dependencies = [
  "nested-sequences",
  "null-to-empty-string",
  "uniffi-032-types",
+ "uniffi-033-types",
  "uniffi-cs-custom-types-builtin",
  "uniffi-cs-disposable-fixture",
  "uniffi-cs-ext-types-base",
@@ -1447,8 +1479,8 @@ dependencies = [
  "once_cell",
  "paste",
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1457,8 +1489,8 @@ version = "1.0.0"
 dependencies = [
  "once_cell",
  "thiserror 1.0.69",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1466,14 +1498,14 @@ name = "uniffi-cs-ext-types-base"
 version = "0.1.0"
 dependencies = [
  "thiserror 2.0.12",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi-cs-ext-types-consumer"
 version = "0.1.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "uniffi-cs-ext-types-base",
 ]
 
@@ -1481,24 +1513,24 @@ dependencies = [
 name = "uniffi-cs-optional-parameters-fixture"
 version = "1.0.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi-cs-positional-enums"
 version = "0.1.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi-cs-repr-enums"
 version = "0.1.0"
 dependencies = [
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -1506,158 +1538,158 @@ name = "uniffi-cs-stringify"
 version = "1.0.0"
 dependencies = [
  "paste",
- "uniffi 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi-example-arithmetic"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-example-callbacks"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-example-custom-types"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "bytes",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
  "url",
 ]
 
 [[package]]
 name = "uniffi-example-geometry"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-example-rondpoint"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-example-sprites"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-example-todolist"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "once_cell",
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-example-traits"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-fixture-callbacks"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-fixture-coverall"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "once_cell",
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-fixture-docstring"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-fixture-error-types"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-fixture-futures"
 version = "0.21.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "async-trait",
  "futures",
  "once_cell",
  "thiserror 2.0.12",
  "tokio",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-fixture-time"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "chrono",
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi-fixture-trait-methods"
 version = "0.22.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "once_cell",
  "thiserror 2.0.12",
- "uniffi 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi_bindgen"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "533b0312c73e3b54eb78a4b257ceae390962dd4767995778309a74644643f9ac"
+checksum = "ce7d75a679688cd81f926e032fd5240319157193bbae971376cb3136e2a799f7"
 dependencies = [
  "anyhow",
  "askama 0.16.0",
@@ -1673,17 +1705,18 @@ dependencies = [
  "tempfile",
  "textwrap",
  "toml",
- "uniffi_internal_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_meta 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_pipeline 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_internal_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_meta 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_parse_rs 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_pipeline 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "uniffi_testing",
- "uniffi_udl 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_udl 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi_bindgen"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "askama 0.16.0",
@@ -1699,40 +1732,42 @@ dependencies = [
  "tempfile",
  "textwrap",
  "toml",
- "uniffi_internal_macros 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_meta 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_pipeline 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_udl 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi_internal_macros 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_meta 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_parse_rs 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_pipeline 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_udl 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi_build"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "763a19ad720fce8c9a98576e04c0ccc5d2d155aa6b953c864587073292c7ccfc"
+checksum = "dd81808faf97310d368d4f665eacf6e162d58909681b63f3c565cbf1668fd528"
 dependencies = [
  "anyhow",
  "camino",
- "uniffi_bindgen 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_bindgen 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi_build"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "camino",
- "uniffi_bindgen 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi_bindgen 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi_core"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8e32e261c5b0dfaba6488f536e71957dddd6b1a498ac7eb791bee56b60a086be"
+checksum = "dcc9bbafb4b538edcfd917ad8d3cc3ad2475fe05d6da7992df17558421d9a9a3"
 dependencies = [
  "anyhow",
+ "async-trait",
  "bytes",
  "once_cell",
  "static_assertions",
@@ -1740,11 +1775,12 @@ dependencies = [
 
 [[package]]
 name = "uniffi_core"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "async-compat",
+ "async-trait",
  "bytes",
  "once_cell",
  "static_assertions",
@@ -1752,9 +1788,9 @@ dependencies = [
 
 [[package]]
 name = "uniffi_internal_macros"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "84ae78069a5e6772ef694fd5bdb628532c88d2c2f0e7142bf6a384636eadb1af"
+checksum = "7a13da6d52fb64a98183c1b6ce8b37ad01acda03c352236ee57955f2284009bc"
 dependencies = [
  "anyhow",
  "indexmap 2.10.0",
@@ -1765,8 +1801,8 @@ dependencies = [
 
 [[package]]
 name = "uniffi_internal_macros"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "indexmap 2.10.0",
@@ -1777,9 +1813,9 @@ dependencies = [
 
 [[package]]
 name = "uniffi_macros"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330be6770532e86320df31f54c70bb0be67588594e8e77fa56e9083a3fed5d0d"
+checksum = "892e82e7b88e0867998216064a004a1588b5faa93423f3bbfcaf51a32762614e"
 dependencies = [
  "camino",
  "fs-err 3.3.1",
@@ -1789,13 +1825,13 @@ dependencies = [
  "serde",
  "syn 2.0.104",
  "toml",
- "uniffi_meta 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_meta 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi_macros"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "camino",
  "fs-err 3.3.1",
@@ -1805,62 +1841,99 @@ dependencies = [
  "serde",
  "syn 2.0.104",
  "toml",
- "uniffi_meta 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi_meta 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi_meta"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "78de021f5547e56ab16c665a49d67d4fd3d31e77422f7739a2e9359d328cd9e7"
+checksum = "2e8f2f688292e9fe840229d24141e0413df248a86dd6866063c8216721b37d86"
 dependencies = [
  "anyhow",
  "siphasher",
- "uniffi_internal_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "uniffi_pipeline 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_internal_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_pipeline 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi_meta"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "siphasher",
- "uniffi_internal_macros 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "uniffi_pipeline 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi_internal_macros 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "uniffi_pipeline 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+]
+
+[[package]]
+name = "uniffi_parse_rs"
+version = "0.33.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5ac58f04ed5f6bbdc54fa6ad8e6baf6efb0fbfdd6b247536c8d2f5eab3007dc9"
+dependencies = [
+ "anyhow",
+ "camino",
+ "codespan-reporting",
+ "proc-macro2",
+ "quote",
+ "serde",
+ "syn 2.0.104",
+ "target-lexicon",
+ "thiserror 2.0.12",
+ "toml",
+ "uniffi_meta 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
+]
+
+[[package]]
+name = "uniffi_parse_rs"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
+dependencies = [
+ "anyhow",
+ "camino",
+ "codespan-reporting",
+ "proc-macro2",
+ "quote",
+ "serde",
+ "syn 2.0.104",
+ "target-lexicon",
+ "thiserror 2.0.12",
+ "toml",
+ "uniffi_meta 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi_pipeline"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3f8201bb1907ed8a42d80e11cbc25c8a033e7a31c3cff1d911f56eedb81d4948"
+checksum = "368c2ee526938c4bf06dedd486713506c5453ef9fde3b66c56d9426faa6e6886"
 dependencies = [
  "anyhow",
  "heck 0.5.0",
  "indexmap 2.10.0",
  "tempfile",
- "uniffi_internal_macros 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_internal_macros 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi_pipeline"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "heck 0.5.0",
  "indexmap 2.10.0",
  "tempfile",
- "uniffi_internal_macros 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi_internal_macros 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
 name = "uniffi_testing"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fec91e7b3d258554335da3d4ecf3d055f7bb4a34aa52b89d28ad2380e10579a0"
+checksum = "fee8b27fb746b91e336a862e5f78b20f12bce5ac9d9bae1820fa4063d1b605fc"
 dependencies = [
  "anyhow",
  "camino",
@@ -1871,25 +1944,25 @@ dependencies = [
 
 [[package]]
 name = "uniffi_udl"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6e57996bc58009cc29bf04845d627ae313c2547b87171c1c349d6c51a1656c0"
+checksum = "4c5e85827544ffa991a8c39a6d1a5d4b915cd04b3fc550ad977ddd80e44768f7"
 dependencies = [
  "anyhow",
  "textwrap",
- "uniffi_meta 0.32.0 (registry+https://github.com/rust-lang/crates.io-index)",
+ "uniffi_meta 0.33.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "weedle2 5.0.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "uniffi_udl"
-version = "0.32.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+version = "0.33.0"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "anyhow",
  "textwrap",
- "uniffi_meta 0.32.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
- "weedle2 5.0.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0)",
+ "uniffi_meta 0.33.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
+ "weedle2 5.0.0 (git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0)",
 ]
 
 [[package]]
@@ -1942,7 +2015,7 @@ dependencies = [
 [[package]]
 name = "weedle2"
 version = "5.0.0"
-source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.32.0#5c7b73906358e1a7acdc1bdc7bf5cd86fb27e44c"
+source = "git+https://github.com/mozilla/uniffi-rs.git?tag=v0.33.0#39baae76c21fc47603f890d702072254592f7dd8"
 dependencies = [
  "nom",
 ]

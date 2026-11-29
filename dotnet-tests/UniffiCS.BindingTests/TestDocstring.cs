@@ -66,6 +66,9 @@ public class TestDocstring
             "// <docstring-associated-error>",
             "// <docstring-callback-method>",
             "// <docstring-callback>",
+            // A `///` comment carries `/*` and `*/` as they are.
+            "// <docstring-comment-close>",
+            "// <docstring-comment-open>",
             "// <docstring-enum-variant-2>",
             "// <docstring-enum-variant>",
             "// <docstring-enum>",
