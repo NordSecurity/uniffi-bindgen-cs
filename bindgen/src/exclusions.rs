@@ -216,7 +216,7 @@ fn type_users(ci: &ComponentInterface) -> Vec<(&str, &Type)> {
     uses
 }
 
-/// `Type::iter_types` does not look inside `Type::Box`, which 0.32 uses for
+/// `Type::iter_types` does not look inside `Type::Box`, which UniFFI uses for
 /// recursive records and enums, so step into it here.
 fn collect_types<'a>(ty: &'a Type, visit: &mut impl FnMut(&'a Type)) {
     for t in ty.iter_types() {

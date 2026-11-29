@@ -44,6 +44,23 @@ public class TestUniffi033Types
     }
 
     [Fact]
+    public void MutBytesCannotAliasAnotherArgument()
+    {
+        // Rust would see a `&mut [u8]` and a `&[u8]` over the same memory.
+        var buf = new byte[] { 1, 2, 3 };
+        var e = Assert.Throws<ArgumentException>(() => Uniffi033TypesMethods.CopyBytes(buf, buf));
+        Assert.Equal("dst", e.ParamName);
+        Assert.Equal(new byte[] { 1, 2, 3 }, buf);
+    }
+
+    [Fact]
+    public void EmptyMutBytesMayBeTheSameArray()
+    {
+        var buf = Array.Empty<byte>();
+        Assert.Equal(0u, Uniffi033TypesMethods.CopyBytes(buf, buf));
+    }
+
+    [Fact]
     public void MutBytesOnAFallibleCall()
     {
         var buf = new byte[] { 41 };

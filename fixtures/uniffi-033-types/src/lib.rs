@@ -36,7 +36,7 @@ pub fn copy_bytes(dst: &mut [u8], src: &[u8]) -> u32 {
     n as u32
 }
 
-/// A fallible call, which takes the `RustCallWithError` path; it writes before it can fail.
+/// A fallible call, which takes the `RustCallWithError` path; it writes only when it succeeds.
 #[uniffi::export]
 pub fn increment_first(buf: &mut [u8]) -> Result<u8, FillError> {
     let first = buf.first_mut().ok_or(FillError::Empty)?;

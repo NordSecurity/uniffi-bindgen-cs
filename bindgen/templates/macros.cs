@@ -20,11 +20,7 @@
 #}
 {%- macro ffi_call_body(prefix, func) -%}
 {%- if func.arguments()|has_borrowed_bytes %} {
-    {%- for arg in func.arguments() %}
-    {%- if arg.is_borrowed_bytes() %}
-    using var _fb_{{ arg.name() }} = new ForeignBytesPin({{ arg.name()|var_name }});
-    {%- endif %}
-    {%- endfor %}
+    {%- call pin_borrowed_bytes(func) %}
     {% if func.ffi_func().return_type().is_some() %}return {% endif %}
     {%- call ffi_lib_call(prefix, func) %};
 }
@@ -32,6 +28,28 @@
     {% call ffi_lib_call(prefix, func) %}
 {%- endif %}
 {%- endmacro -%}
+
+{#
+// Pins every borrowed-bytes argument as `_fb_<name>`, which `lower_arg_list` passes on. Rust
+// must not see a `&mut [u8]` overlap another borrow, and two `byte[]` arguments overlap exactly
+// when they are the same non-empty array, so that is refused before the call.
+#}
+{%- macro pin_borrowed_bytes(func) %}
+    {%- for arg in func.arguments() %}
+    {%- if arg.is_borrowed_bytes() %}
+    using var _fb_{{ arg.name() }} = new ForeignBytesPin({{ arg.name()|var_name }});
+    {%- endif %}
+    {%- endfor %}
+    {%- for arg in func.arguments() %}
+    {%- if arg.is_borrowed_bytes_mut() %}
+    {%- for other in func.arguments() %}
+    {%- if other.is_borrowed_bytes() && other.name() != arg.name() %}
+    ForeignBytesPin.ThrowIfAliased({{ arg.name()|var_name }}, {{ other.name()|var_name }}, nameof({{ arg.name()|var_name }}), nameof({{ other.name()|var_name }}));
+    {%- endif %}
+    {%- endfor %}
+    {%- endif %}
+    {%- endfor %}
+{%- endmacro %}
 
 {%- macro ffi_lib_call(prefix, func) -%}
     _UniFFILib.{{ func.ffi_func().name() }}(

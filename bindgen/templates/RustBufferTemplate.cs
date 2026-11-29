@@ -93,6 +93,16 @@ internal struct ForeignBytesPin : IDisposable {
         get { return new ForeignBytes { length = _length, data = _handle.AddrOfPinnedObject() }; }
     }
 
+    // Rust may not see a `&mut [u8]` overlap any other borrow of the same bytes.
+    public static void ThrowIfAliased(byte[] mutable, byte[] other, string mutableName, string otherName) {
+        if (mutable.Length > 0 && object.ReferenceEquals(mutable, other)) {
+            throw new ArgumentException(
+                $"{mutableName} is lent to Rust as writable bytes, so it cannot also be passed as {otherName}",
+                mutableName
+            );
+        }
+    }
+
     public void Dispose() {
         if (_handle.IsAllocated) {
             _handle.Free();

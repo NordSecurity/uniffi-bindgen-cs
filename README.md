@@ -25,7 +25,8 @@ uniffi-bindgen-cs path/to/libdefinitions.so --out-dir path/to/out
 ```
 Generates a bindings file for every UniFFI crate built into the library. Each crate's UDL file and
 `uniffi.toml` are found through `cargo metadata`. Pass `--crate <name>` to generate one of them.
-`--library` is still accepted, but a library is recognised by its extension.
+`--library` is still accepted, but no longer needed: any source that is neither a `.udl` file nor
+`src:<crate>` is read as a library.
 
 ```bash
 uniffi-bindgen-cs src:my-crate --out-dir path/to/out
@@ -33,7 +34,8 @@ uniffi-bindgen-cs src:my-crate --out-dir path/to/out
 Generates bindings from the crate's Rust sources without building it (UniFFI's experimental
 `uniffi_parse_rs`). `--features`, `--all-features`, `--no-default-features` and `--target` select
 what is read. API checksums are not checked at startup in this mode, since they are not known
-until the library is built.
+until the library is built. The parser does not read every construct yet: a crate with a remote
+trait (`#[uniffi::export(remote)]`) fails with "Invalid attribute".
 
 # How to integrate bindings
 
