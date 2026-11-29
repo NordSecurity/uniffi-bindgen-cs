@@ -1,0 +1,6 @@
+# A crate that does not use UniFFI, so `uniffi-033-types` can export one of its traits as remote.
+[package]
+name = "remote-trait"
+version = "1.0.0"
+edition = "2021"
+publish = false

@@ -1,0 +1,15 @@
+[package]
+name = "uniffi-033-types"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib"]
+name = "uniffi_033_types"
+
+[dependencies]
+remote-trait = { path = "remote-trait" }
+thiserror = "1.0"
+uniffi = { workspace = true, features = ["build"] }
+uniffi_macros.workspace = true

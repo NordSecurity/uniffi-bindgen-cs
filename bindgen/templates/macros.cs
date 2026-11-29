@@ -11,10 +11,10 @@
 {#
 // Renders the body of the lambda passed to `RustCall`/`RustCallWithError`.
 //
-// `[ByRef] bytes` (`&[u8]`) arguments cross the FFI as a borrowed `ForeignBytes` (pointer +
-// length) rather than an owned `RustBuffer`, so the managed array has to stay pinned until the
-// call returns. When such an argument is present we emit a statement body that pins it for the
-// duration of the call; otherwise an expression body, as before.
+// `[ByRef] bytes` (`&[u8]`) and `[ByMutRef] bytes` (`&mut [u8]`) arguments cross the FFI as a
+// borrowed `ForeignBytes` (pointer + length) rather than an owned `RustBuffer`, so the managed
+// array has to stay pinned until the call returns. When such an argument is present we emit a
+// statement body that pins it for the duration of the call; otherwise an expression body.
 //
 // `prefix` is a leading argument (a lowered `self`), or "" for free functions.
 #}

@@ -10,7 +10,7 @@ Minimum Rust version required to install `uniffi-bindgen-cs` is `1.88`.
 Newer Rust versions should also work fine.
 
 ```bash
-cargo install uniffi-bindgen-cs --git https://github.com/NordSecurity/uniffi-bindgen-cs --tag v0.12.0+v0.32.0
+cargo install uniffi-bindgen-cs --git https://github.com/NordSecurity/uniffi-bindgen-cs --tag v0.13.0+v0.33.0
 ```
 
 # How to generate bindings
@@ -19,6 +19,21 @@ cargo install uniffi-bindgen-cs --git https://github.com/NordSecurity/uniffi-bin
 uniffi-bindgen-cs path/to/definitions.udl
 ```
 Generates bindings file `path/to/definitions.cs`
+
+```bash
+uniffi-bindgen-cs path/to/libdefinitions.so --out-dir path/to/out
+```
+Generates a bindings file for every UniFFI crate built into the library. Each crate's UDL file and
+`uniffi.toml` are found through `cargo metadata`. Pass `--crate <name>` to generate one of them.
+`--library` is still accepted, but a library is recognised by its extension.
+
+```bash
+uniffi-bindgen-cs src:my-crate --out-dir path/to/out
+```
+Generates bindings from the crate's Rust sources without building it (UniFFI's experimental
+`uniffi_parse_rs`). `--features`, `--all-features`, `--no-default-features` and `--target` select
+what is read. API checksums are not checked at startup in this mode, since they are not known
+until the library is built.
 
 # How to integrate bindings
 
@@ -50,8 +65,9 @@ There are a few requirements depending on your target framework version.
 
 Currently size of strings/byte[]/lists/dictionaries/sets is limited to `i32: 2^31`. Exceeding this limit will result in exceptions.
 
-This does not apply to `[ByRef] bytes` / `&[u8]` arguments, which are passed to Rust as a pointer into
-the pinned C# array rather than copied into a `RustBuffer`.
+This does not apply to `[ByRef] bytes` / `&[u8]` and `[ByMutRef] bytes` / `&mut [u8]` arguments,
+which are passed to Rust as a pointer into the pinned C# array rather than copied into a
+`RustBuffer`. For `&mut [u8]`, Rust writes into that array.
 
 # Configuration options
 
@@ -86,6 +102,7 @@ The table shows `uniffi-rs` version history for tags that were published before 
 
 | uniffi-bindgen-cs version                 | uniffi-rs version                                |
 |-------------------------------------------|--------------------------------------------------|
+| v0.13.0                                   | v0.33.0                                          |
 | v0.12.0                                   | v0.32.0                                          |
 | v0.11.0                                   | v0.31.0                                          |
 | v0.10.0                                   | v0.29.4                                          |

@@ -1,10 +1,25 @@
 # Configuration options
 
-It's possible to configure some settings by passing `--config` argument to the generator. All
-configuration keys are defined in `bindings.csharp` section.
+Settings are read from each crate's `uniffi.toml`, and can be overridden by passing `--config`
+to the generator. All configuration keys are defined in the `bindings.csharp` section.
 ```bash
 uniffi-bindgen-cs path/to/definitions.udl --config path/to/uniffi.toml
 ```
+
+`--config` takes either of two files:
+
+- A `uniffi.toml`-style file, merged over the `uniffi.toml` of every crate the generator writes
+    bindings for.
+- A UniFFI [global config file](https://mozilla.github.io/uniffi-rs/latest/bindings.html#global-configuration),
+    recognised by its `[defaults]`, `[crates.<name>]` or `[crate-roots]` sections: `[defaults]`
+    applies under each crate's `uniffi.toml`, and `[crates.<name>]` over that crate's.
+    ```toml
+    [defaults.bindings.csharp]
+    access_modifier = "public"
+
+    [crates.my_crate.bindings.csharp]
+    namespace = "Example.MyCrate"
+    ```
 
 - `cdylib_name` - override the dynamic library name linked by generated bindings, excluding `lib`
     prefix and `.dll` file extension. When using `--library` mode, defaults to library's name.

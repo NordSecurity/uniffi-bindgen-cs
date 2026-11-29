@@ -1,3 +1,21 @@
+### v0.13.0+v0.33.0
+- **BREAKING** Upgrade to [UniFFI 0.33.0](https://mozilla.github.io/uniffi-rs/latest/Upgrading.html)
+  - The contract version moved to 33, so bindings built with 0.12.x will not load a library built
+    with 0.33.x (and vice versa)
+  - The generator now drives `uniffi_bindgen` through `BindgenLoader`, since 0.33 removed the
+    library-mode API it used. A library source is recognised by its extension, so `--library` is
+    no longer needed (it is still accepted), and `--crate` no longer requires it
+- Add support for `[ByMutRef] bytes` / `&mut [u8]` arguments: the C# `byte[]` is pinned and lent to
+  Rust as `ForeignBytes`, so Rust writes into it with no copy in either direction
+- Add support for remote traits (`#[uniffi::export(remote)]`, `[Trait, Remote]`), which only Rust
+  can implement
+- Add `src:<crate>` sources, which generate bindings from Rust sources without building the crate
+  (UniFFI's experimental `uniffi_parse_rs`), with `--features`, `--all-features`,
+  `--no-default-features`, `--target` and `--metadata-no-deps`. API checksums are not checked at
+  startup for bindings generated this way
+- `--config` also accepts a UniFFI global config file (`[defaults]`, `[crates.<name>]`,
+  `[crate-roots]`); a `uniffi.toml`-style file is still merged over every crate's config
+
 ### v0.12.0+v0.32.0
 - **BREAKING** Upgrade to [UniFFI 0.32.0](https://mozilla.github.io/uniffi-rs/latest/Upgrading.html)
   - `[ByRef] bytes` / `&[u8]` arguments now cross the FFI as a borrowed `ForeignBytes` (pointer +

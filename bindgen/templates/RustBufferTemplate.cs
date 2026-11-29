@@ -73,7 +73,8 @@ internal struct ForeignBytes {
 }
 
 // Pins a `byte[]` so Rust can borrow it as `ForeignBytes` without copying. `[ByRef] bytes`
-// (`&[u8]`) arguments take this zero-copy path instead of being copied into a `RustBuffer`.
+// (`&[u8]`) and `[ByMutRef] bytes` (`&mut [u8]`) arguments take this zero-copy path instead of
+// being copied into a `RustBuffer`; for `&mut [u8]`, Rust's writes land in the array itself.
 // The array must stay pinned until the FFI call returns, so this is always used as a
 // `using` declaration wrapping the call.
 internal struct ForeignBytesPin : IDisposable {
