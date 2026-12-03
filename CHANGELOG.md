@@ -1,3 +1,6 @@
+### v0.12.2+v0.32.2
+- Add `--udl-dir` argument, which lets library mode read UDL files from a directory instead of locating them through `cargo metadata`, for build systems without Cargo such as Bazel or Buck
+
 ### v0.12.1+v0.32.2
 - Upgrade to UniFFI 0.32.2
 
